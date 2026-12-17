@@ -26,7 +26,13 @@ fs.mkdirSync(path.dirname(wav), {recursive: true});
 execFileSync('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-i', input, '-ar', '16000', '-ac', '1', wav]);
 
 const whisperCppOutput = await transcribe({inputPath: wav, whisperPath, whisperCppVersion: version, model, tokenLevelTimestamps: true, printOutput: false});
-const {captions} = toCaptions({whisperCppOutput});
+const captions = [];
+// whisper.cpp emits punctuation as its own token: glue it to the word before.
+for (const c of toCaptions({whisperCppOutput}).captions) {
+	const prev = captions[captions.length - 1];
+	if (prev && /^[\s.,!?;:…"'”)]+$/.test(c.text)) Object.assign(prev, {text: prev.text + c.text.trim(), endMs: Math.max(prev.endMs, c.endMs)});
+	else captions.push(c);
+}
 fs.writeFileSync(output, JSON.stringify(captions, null, 1));
 fs.rmSync(wav);
 console.log(`words: ${captions.length} -> ${output}`);

@@ -2,7 +2,9 @@
 
 An agent workflow plus a Remotion template for making faceless vertical shorts (YouTube Shorts, Instagram Reels, TikTok) with a coding agent such as Claude Code. You bring the channel idea; the agent researches, writes, voices, builds and renders. You approve three times.
 
-![Storyboard of the included example](docs/storyboard.jpg)
+<a href="docs/demo.mp4"><img src="docs/demo.gif" width="240" alt="Demo short made with this kit"></a>
+
+**[▶ Watch the demo with sound (60 s)](docs/demo.mp4)**: a short about this kit, made with this kit. Script written by Claude under the rules in `rules/`, voice by Fish Audio ("Adrian"), edited by the `Short` composition from one `short.json`, three human approvals.
 
 ```
 topic → script ① → voiceover → visuals ② → build + storyboard ③ → render → upload package

@@ -100,12 +100,14 @@ const SceneView: React.FC<{scene: Scene; src?: string; theme: Theme; fadeIn: boo
 		<AbsoluteFill style={{opacity, overflow: 'hidden', background: theme.bg}}>
 			{src && (isVideo(src) ? <OffthreadVideo src={src} muted startFrom={Math.round((scene.clipFrom ?? 0) * FPS)} style={style} /> : <Img src={src} style={style} />)}
 			{scene.card && (
-				<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', padding: 80}}>
-					<div style={{color: theme.accent, fontSize: 190, fontWeight: 900, lineHeight: 1, textAlign: 'center', transform: `scale(${interpolate(t, [0, 0.35], [0.85, 1], clamp)})`}}>{scene.card}</div>
-				</AbsoluteFill>
+				// Card and its sub line share the space above the captions (which start at y 1180).
+				<div style={{position: 'absolute', left: 80, right: 80, top: 260, height: 860, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 36}}>
+					<div style={{color: theme.accent, fontSize: Math.min(190, Math.floor(1500 / Math.max(...scene.card.split(/\s+/).map((w) => w.length)))), fontWeight: 900, lineHeight: 1, textAlign: 'center', transform: `scale(${interpolate(t, [0, 0.35], [0.85, 1], clamp)})`}}>{scene.card}</div>
+					{scene.sub && <div style={{color: theme.text, fontSize: 44, fontWeight: 600, letterSpacing: 1, textAlign: 'center'}}>{scene.sub}</div>}
+				</div>
 			)}
-			{scene.sub && (
-				<div style={{position: 'absolute', left: 80, right: 80, top: scene.card ? 1130 : 380, textAlign: 'center', color: theme.text, fontSize: 44, fontWeight: 600, letterSpacing: 1, textShadow: '0 2px 12px rgba(0,0,0,0.8)'}}>{scene.sub}</div>
+			{scene.sub && !scene.card && (
+				<div style={{position: 'absolute', left: 80, right: 80, top: 380, textAlign: 'center', color: theme.text, fontSize: 44, fontWeight: 600, letterSpacing: 1, textShadow: '0 2px 12px rgba(0,0,0,0.8)'}}>{scene.sub}</div>
 			)}
 		</AbsoluteFill>
 	);
@@ -132,7 +134,7 @@ const Captions: React.FC<{captions: Caption[]; t: number; pageMs: number; theme:
 	return (
 		<div style={{position: 'absolute', top: 1180, left: 60, right: 60, textAlign: 'center', transform: `scale(${pop})`}}>
 			{page.tokens.map((tok, i) => (
-				<span key={i} style={{color: ms >= tok.fromMs && ms < tok.toMs ? theme.accent : theme.text, fontSize: 86, fontWeight: 900, textTransform: 'uppercase', whiteSpace: 'pre', WebkitTextStroke: '3px rgba(0,0,0,0.85)', paintOrder: 'stroke', textShadow: '0 4px 18px rgba(0,0,0,0.7)'}}>
+				<span key={i} style={{color: ms >= tok.fromMs && ms < tok.toMs ? theme.accent : theme.text, fontSize: 80, fontWeight: 900, lineHeight: 1.1, textTransform: 'uppercase', whiteSpace: 'pre-wrap', WebkitTextStroke: '3px rgba(0,0,0,0.85)', paintOrder: 'stroke', textShadow: '0 4px 18px rgba(0,0,0,0.7)'}}>
 					{tok.text}
 				</span>
 			))}
