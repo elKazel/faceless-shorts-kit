@@ -1,0 +1,3 @@
+All files in this folder were generated with ffmpeg test sources (mandelbrot, gradients, cellauto, life)
+for the demo. No third-party material. captions.json is hand-timed demo data (no voiceover file),
+so the example renders silently.

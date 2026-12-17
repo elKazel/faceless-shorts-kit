@@ -1,0 +1,14 @@
+{
+  "hook": "No camera. Still moving.",
+  "badge": "Demo",
+  "captions": "captions.json",
+  "followHint": {"at": 12.6, "text": "More on the channel"},
+  "scenes": [
+    {"start": 0, "media": "01_fractal.jpg", "motion": "in"},
+    {"start": 2.26, "media": "03_cells.mp4", "motion": "out"},
+    {"start": 4.05, "media": "02_gradient.jpg", "motion": "left", "sub": "script · pictures · timing"},
+    {"start": 9.7, "card": "3", "sub": "approvals"},
+    {"start": 11.58, "media": "04_life.mp4", "motion": "right", "bw": true},
+    {"start": 14.93, "media": "01_fractal.jpg", "motion": "out"}
+  ]
+}

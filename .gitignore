@@ -1,0 +1,18 @@
+# secrets
+.env
+*.env
+
+# build output and tools that download themselves
+node_modules/
+video/out/
+video/whisper.cpp/
+
+# your own shorts stay local; only the example ships
+video/public/shorts/*
+!video/public/shorts/example/
+runs/*
+!runs/.gitkeep
+
+__pycache__/
+.DS_Store
+Thumbs.db

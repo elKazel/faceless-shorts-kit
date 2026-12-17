@@ -1,0 +1,296 @@
+[
+ {
+  "text": "This",
+  "startMs": 200,
+  "endMs": 540,
+  "timestampMs": 380,
+  "confidence": null
+ },
+ {
+  "text": " video",
+  "startMs": 560,
+  "endMs": 945,
+  "timestampMs": 762.5,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 965,
+  "endMs": 1260,
+  "timestampMs": 1122.5,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 1280,
+  "endMs": 1530,
+  "timestampMs": 1415,
+  "confidence": null
+ },
+ {
+  "text": " camera.",
+  "startMs": 1550,
+  "endMs": 2040,
+  "timestampMs": 1905,
+  "confidence": null
+ },
+ {
+  "text": " But",
+  "startMs": 2260,
+  "endMs": 2555,
+  "timestampMs": 2417.5,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 2575,
+  "endMs": 2960,
+  "timestampMs": 2777.5,
+  "confidence": null
+ },
+ {
+  "text": " frame",
+  "startMs": 2980,
+  "endMs": 3365,
+  "timestampMs": 3182.5,
+  "confidence": null
+ },
+ {
+  "text": " moves.",
+  "startMs": 3385,
+  "endMs": 3830,
+  "timestampMs": 3717.5,
+  "confidence": null
+ },
+ {
+  "text": " Because",
+  "startMs": 4050,
+  "endMs": 4525,
+  "timestampMs": 4297.5,
+  "confidence": null
+ },
+ {
+  "text": " an",
+  "startMs": 4545,
+  "endMs": 4795,
+  "timestampMs": 4680,
+  "confidence": null
+ },
+ {
+  "text": " agent",
+  "startMs": 4815,
+  "endMs": 5200,
+  "timestampMs": 5017.5,
+  "confidence": null
+ },
+ {
+  "text": " wrote",
+  "startMs": 5220,
+  "endMs": 5605,
+  "timestampMs": 5422.5,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 5625,
+  "endMs": 5920,
+  "timestampMs": 5782.5,
+  "confidence": null
+ },
+ {
+  "text": " script,",
+  "startMs": 5940,
+  "endMs": 6430,
+  "timestampMs": 6295,
+  "confidence": null
+ },
+ {
+  "text": " picked",
+  "startMs": 6650,
+  "endMs": 7080,
+  "timestampMs": 6875,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 7100,
+  "endMs": 7395,
+  "timestampMs": 7257.5,
+  "confidence": null
+ },
+ {
+  "text": " pictures",
+  "startMs": 7415,
+  "endMs": 7935,
+  "timestampMs": 7685,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 7955,
+  "endMs": 8250,
+  "timestampMs": 8112.5,
+  "confidence": null
+ },
+ {
+  "text": " timed",
+  "startMs": 8270,
+  "endMs": 8655,
+  "timestampMs": 8472.5,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 8675,
+  "endMs": 9060,
+  "timestampMs": 8877.5,
+  "confidence": null
+ },
+ {
+  "text": " word.",
+  "startMs": 9080,
+  "endMs": 9480,
+  "timestampMs": 9390,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 9700,
+  "endMs": 9995,
+  "timestampMs": 9857.5,
+  "confidence": null
+ },
+ {
+  "text": " approve",
+  "startMs": 10015,
+  "endMs": 10490,
+  "timestampMs": 10262.5,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 10510,
+  "endMs": 10895,
+  "timestampMs": 10712.5,
+  "confidence": null
+ },
+ {
+  "text": " times.",
+  "startMs": 10915,
+  "endMs": 11360,
+  "timestampMs": 11247.5,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 11580,
+  "endMs": 11875,
+  "timestampMs": 11737.5,
+  "confidence": null
+ },
+ {
+  "text": " script.",
+  "startMs": 11895,
+  "endMs": 12385,
+  "timestampMs": 12250,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 12605,
+  "endMs": 12900,
+  "timestampMs": 12762.5,
+  "confidence": null
+ },
+ {
+  "text": " pictures.",
+  "startMs": 12920,
+  "endMs": 13500,
+  "timestampMs": 13320,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 13720,
+  "endMs": 14015,
+  "timestampMs": 13877.5,
+  "confidence": null
+ },
+ {
+  "text": " storyboard.",
+  "startMs": 14035,
+  "endMs": 14705,
+  "timestampMs": 14480,
+  "confidence": null
+ },
+ {
+  "text": " So",
+  "startMs": 14925,
+  "endMs": 15175,
+  "timestampMs": 15060,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 15195,
+  "endMs": 15490,
+  "timestampMs": 15352.5,
+  "confidence": null
+ },
+ {
+  "text": " only",
+  "startMs": 15510,
+  "endMs": 15850,
+  "timestampMs": 15690,
+  "confidence": null
+ },
+ {
+  "text": " thing",
+  "startMs": 15870,
+  "endMs": 16255,
+  "timestampMs": 16072.5,
+  "confidence": null
+ },
+ {
+  "text": " left",
+  "startMs": 16275,
+  "endMs": 16615,
+  "timestampMs": 16455,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 16635,
+  "endMs": 16930,
+  "timestampMs": 16792.5,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 16950,
+  "endMs": 17245,
+  "timestampMs": 17107.5,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 17265,
+  "endMs": 17515,
+  "timestampMs": 17400,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 17535,
+  "endMs": 17830,
+  "timestampMs": 17692.5,
+  "confidence": null
+ },
+ {
+  "text": " idea.",
+  "startMs": 17850,
+  "endMs": 18250,
+  "timestampMs": 18160,
+  "confidence": null
+ }
+]
